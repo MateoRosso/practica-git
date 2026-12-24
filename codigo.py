@@ -1,4 +1,4 @@
-nombre = "Agustin"
+nombre = "PEPE"
 apellido = "Rosso" 
 
 print("Hola, mi nombre es " + nombre + " " + apellido + "." + "como estas")
